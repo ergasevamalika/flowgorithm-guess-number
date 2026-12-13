@@ -4,22 +4,22 @@
         <attribute name="name" value="guess-num."/>
         <attribute name="authors" value="Ergasheva-Malika"/>
         <attribute name="about" value=""/>
-        <attribute name="saved" value="2026-12-13 12:00:35 "/>
+        <attribute name="saved" value="2026-12-13 12:16:20 "/>
         <attribute name="created" value="RXJnYXNoZXZhLU1hbGlrYTtQQy0wMjsyMDI2LTEyLTExOyIwMzoyODo1MSAiOzMwMzM="/>
         <attribute name="edited" value="RXJnYXNoZXZhLU1hbGlrYTtQQy0wMjsyMDI2LTEyLTExOyIwMzo0NjowNyAiOzE7MzE0Mg=="/>
-        <attribute name="edited" value="ZnJlZS1lNzRmMGMyZjtQQy0xMjsyMDI2LTEyLTEzOyIxMjowMDozNSAiOzI7MjY1NQ=="/>
+        <attribute name="edited" value="ZnJlZS1lNzRmMGMyZjtQQy0xMjsyMDI2LTEyLTEzOyIxMjoxNjoyMCAiOzM7MjY1Nw=="/>
     </attributes>
     <function name="Main" type="None" variable="">
         <parameters/>
         <body>
             <output expression="&quot;&#1089;&#1082;&#1086;&#1083;&#1100;&#1082;&#1086;? &quot;" newline="True"/>
             <declare name="secret, guess" type="Integer" array="False" size=""/>
-            <input variable="secret"/>
+            <assign variable="secret" expression="37"/>
+            <input variable="guess"/>
             <while expression="secret &lt; 1 or secret &gt; 100">
                 <output expression="&quot;&#1095;&#1080;&#1089;&#1083;&#1086; &#1086;&#1090; 1 &#1076;&#1086; 100&quot;" newline="True"/>
-                <input variable="secret"/>
+                <input variable="guess"/>
             </while>
-            <assign variable="guess" expression="37"/>
             <if expression="guess &lt; 1 or guess &gt; 100">
                 <then>
                     <output expression="&quot;&#1095;&#1080;&#1089;&#1083;&#1086; &#1086;&#1090; 1 &#1076;&#1086; 100&quot;" newline="True"/>
@@ -33,12 +33,12 @@
                 <else>
                     <if expression="guess &lt; secret">
                         <then>
-                            <output expression="&quot;&#1084;&#1077;&#1085;&#1100;&#1096;&#1077;&quot;" newline="True"/>
+                            <output expression="&quot;&#1073;&#1086;&#1083;&#1100;&#1096;&#1077;&quot;" newline="True"/>
                         </then>
                         <else>
                             <if expression="guess &gt; secret">
                                 <then>
-                                    <output expression="&quot;&#1073;&#1086;&#1083;&#1100;&#1096;&#1077;&quot;" newline="True"/>
+                                    <output expression="&quot;&#1084;&#1077;&#1085;&#1100;&#1096;&#1077;&quot;" newline="True"/>
                                 </then>
                                 <else/>
                             </if>
